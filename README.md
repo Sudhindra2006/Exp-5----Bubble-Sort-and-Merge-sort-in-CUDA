@@ -1,8 +1,8 @@
 # Exp5 Bubble Sort and Merge sort in CUDA
 
-<h3>SUDHINDRA R</h3>
+<h3>NAME: SUDHINDRA R</h3>
 
-<h3>212224240164</h3>
+<h3>REG NO: 212224240164</h3>
 
 
 **Objective:**
